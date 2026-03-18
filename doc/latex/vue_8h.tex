@@ -1,0 +1,212 @@
+\hypertarget{vue_8h}{}\doxysection{vue.\+h File Reference}
+\label{vue_8h}\index{vue.h@{vue.h}}
+
+
+CE module contiens l\textquotesingle{}interface de la \mbox{\hyperlink{struct_vue}{Vue}} pour l\textquotesingle{}implémentation du jeu puissance 4.  
+
+
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include $<$gtk/gtk.\+h$>$}\newline
+{\ttfamily \#include \char`\"{}modele.\+h\char`\"{}}\newline
+Include dependency graph for vue.\+h\+:
+% FIG 0
+This graph shows which files directly or indirectly include this file\+:
+% FIG 1
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_bouton}{Bouton}}
+\item 
+struct \mbox{\hyperlink{struct_bouton_select}{Bouton\+Select}}
+\item 
+struct \mbox{\hyperlink{struct_vue}{Vue}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{vue_8h_ac80428e55f890cd842002bd7c392d0a8}\label{vue_8h_ac80428e55f890cd842002bd7c392d0a8}} 
+\#define {\bfseries NB\+\_\+\+LIGNE\+\_\+\+MAX}~20
+\item 
+\mbox{\Hypertarget{vue_8h_a46a7992dbd13a993390502c5df90211d}\label{vue_8h_a46a7992dbd13a993390502c5df90211d}} 
+\#define {\bfseries NB\+\_\+\+COLONNES\+\_\+\+MAX}~20
+\end{DoxyCompactItemize}
+\doxysubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{vue_8h_aa304d0ca681f782b1d7735da33037dd7}\label{vue_8h_aa304d0ca681f782b1d7735da33037dd7}} 
+enum {\bfseries Couleur} \{ {\bfseries blanc}
+, {\bfseries rouge}
+, {\bfseries jaune}
+ \}
+\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{struct_vue}{Vue}} $\ast$ \mbox{\hyperlink{vue_8h_ae5f4657312bd39af3898ea8c882a15a9}{Vue\+Constructor}} (\mbox{\hyperlink{struct_modele}{Modele}} $\ast$modele, Gtk\+Widget $\ast$p\+Fenetre, Gtk\+Widget $\ast$p\+Table, Gtk\+Widget $\ast$infobar)
+\begin{DoxyCompactList}\small\item\em Constructor for \mbox{\hyperlink{struct_vue}{Vue}}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{vue_8h_a9f507fd1b7f10731c3e8d74a7ae21b2a}{create\+\_\+bouton\+\_\+grid}} (\mbox{\hyperlink{struct_vue}{Vue}} $\ast$vue)
+\begin{DoxyCompactList}\small\item\em Create a bouton grid et retourne un Vbox rempi avec le visuel du jeu. \end{DoxyCompactList}\item 
+Gtk\+Widget $\ast$ \mbox{\hyperlink{vue_8h_a1ae3724f4e349fe34c7f1978ba8b4ec7}{creer\+\_\+fenetre}} ()
+\begin{DoxyCompactList}\small\item\em Cree une fenetre. \end{DoxyCompactList}\item 
+Gtk\+Widget $\ast$ \mbox{\hyperlink{vue_8h_a0bc96047c1ed27a60b3fd21536fa040e}{creer\+\_\+popup}} ()
+\begin{DoxyCompactList}\small\item\em Cree un popup. \end{DoxyCompactList}\item 
+Gtk\+Widget $\ast$ \mbox{\hyperlink{vue_8h_a0398cb458f0090998edc4709d26b2d84}{creer\+\_\+\+Info\+Bar}} (\mbox{\hyperlink{struct_vue}{Vue}} $\ast$vue)
+\begin{DoxyCompactList}\small\item\em Crée l\textquotesingle{}infobar. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{vue_8h_ac1dc0711fc36b46205264f345c04af7a}{click\+\_\+menu\+\_\+option\+\_\+about}} (Gtk\+Widget $\ast$p\+Button, gpointer data)
+\begin{DoxyCompactList}\small\item\em Signal pour les options about. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{vue_8h_a02cb040353026115ac63a264394bbc37}{afficher\+\_\+apropos}} (Gtk\+Widget $\ast$p\+Button, gpointer data)
+\begin{DoxyCompactList}\small\item\em Signal pour l\textquotesingle{}option à propos. \end{DoxyCompactList}\item 
+Gtk\+Widget $\ast$ \mbox{\hyperlink{vue_8h_a4f38e0c60d9b152e8f5b945161ecb5d9}{creer\+\_\+popup\+Win}} (char $\ast$str)
+\begin{DoxyCompactList}\small\item\em Cree une fenetre popup. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+CE module contiens l\textquotesingle{}interface de la \mbox{\hyperlink{struct_vue}{Vue}} pour l\textquotesingle{}implémentation du jeu puissance 4. 
+
+\begin{DoxyAuthor}{Author}
+MARZOUK OURO-\/\+GOMMA S204743 et Jamaa Jair 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Date}
+7 mai 2022 
+\end{DoxyDate}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{vue_8h_a02cb040353026115ac63a264394bbc37}\label{vue_8h_a02cb040353026115ac63a264394bbc37}} 
+\index{vue.h@{vue.h}!afficher\_apropos@{afficher\_apropos}}
+\index{afficher\_apropos@{afficher\_apropos}!vue.h@{vue.h}}
+\doxysubsubsection{\texorpdfstring{afficher\_apropos()}{afficher\_apropos()}}
+{\footnotesize\ttfamily void afficher\+\_\+apropos (\begin{DoxyParamCaption}\item[{Gtk\+Widget $\ast$}]{p\+Button,  }\item[{gpointer}]{data }\end{DoxyParamCaption})}
+
+
+
+Signal pour l\textquotesingle{}option à propos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em p\+Button} & \\
+\hline
+{\em data} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{vue_8h_ac1dc0711fc36b46205264f345c04af7a}\label{vue_8h_ac1dc0711fc36b46205264f345c04af7a}} 
+\index{vue.h@{vue.h}!click\_menu\_option\_about@{click\_menu\_option\_about}}
+\index{click\_menu\_option\_about@{click\_menu\_option\_about}!vue.h@{vue.h}}
+\doxysubsubsection{\texorpdfstring{click\_menu\_option\_about()}{click\_menu\_option\_about()}}
+{\footnotesize\ttfamily void click\+\_\+menu\+\_\+option\+\_\+about (\begin{DoxyParamCaption}\item[{Gtk\+Widget $\ast$}]{p\+Button,  }\item[{gpointer}]{data }\end{DoxyParamCaption})}
+
+
+
+Signal pour les options about. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em p\+Button} & Le vouton sur lequel il à été cliqué \\
+\hline
+{\em data} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{vue_8h_a9f507fd1b7f10731c3e8d74a7ae21b2a}\label{vue_8h_a9f507fd1b7f10731c3e8d74a7ae21b2a}} 
+\index{vue.h@{vue.h}!create\_bouton\_grid@{create\_bouton\_grid}}
+\index{create\_bouton\_grid@{create\_bouton\_grid}!vue.h@{vue.h}}
+\doxysubsubsection{\texorpdfstring{create\_bouton\_grid()}{create\_bouton\_grid()}}
+{\footnotesize\ttfamily void create\+\_\+bouton\+\_\+grid (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_vue}{Vue}} $\ast$}]{vue }\end{DoxyParamCaption})}
+
+
+
+Create a bouton grid et retourne un Vbox rempi avec le visuel du jeu. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vue} & La vue \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{vue_8h_a1ae3724f4e349fe34c7f1978ba8b4ec7}\label{vue_8h_a1ae3724f4e349fe34c7f1978ba8b4ec7}} 
+\index{vue.h@{vue.h}!creer\_fenetre@{creer\_fenetre}}
+\index{creer\_fenetre@{creer\_fenetre}!vue.h@{vue.h}}
+\doxysubsubsection{\texorpdfstring{creer\_fenetre()}{creer\_fenetre()}}
+{\footnotesize\ttfamily Gtk\+Widget$\ast$ creer\+\_\+fenetre (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Cree une fenetre. 
+
+\begin{DoxyReturn}{Returns}
+Gtk\+Widget$\ast$ la fenetre créée 
+\end{DoxyReturn}
+\mbox{\Hypertarget{vue_8h_a0398cb458f0090998edc4709d26b2d84}\label{vue_8h_a0398cb458f0090998edc4709d26b2d84}} 
+\index{vue.h@{vue.h}!creer\_InfoBar@{creer\_InfoBar}}
+\index{creer\_InfoBar@{creer\_InfoBar}!vue.h@{vue.h}}
+\doxysubsubsection{\texorpdfstring{creer\_InfoBar()}{creer\_InfoBar()}}
+{\footnotesize\ttfamily Gtk\+Widget$\ast$ creer\+\_\+\+Info\+Bar (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_vue}{Vue}} $\ast$}]{vue }\end{DoxyParamCaption})}
+
+
+
+Crée l\textquotesingle{}infobar. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vue} & La vue \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Gtk\+Widget$\ast$ l\textquotesingle{}infobar créée 
+\end{DoxyReturn}
+\mbox{\Hypertarget{vue_8h_a0bc96047c1ed27a60b3fd21536fa040e}\label{vue_8h_a0bc96047c1ed27a60b3fd21536fa040e}} 
+\index{vue.h@{vue.h}!creer\_popup@{creer\_popup}}
+\index{creer\_popup@{creer\_popup}!vue.h@{vue.h}}
+\doxysubsubsection{\texorpdfstring{creer\_popup()}{creer\_popup()}}
+{\footnotesize\ttfamily Gtk\+Widget$\ast$ creer\+\_\+popup (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Cree un popup. 
+
+\begin{DoxyReturn}{Returns}
+Gtk\+Widget$\ast$ le popup créé 
+\end{DoxyReturn}
+\mbox{\Hypertarget{vue_8h_a4f38e0c60d9b152e8f5b945161ecb5d9}\label{vue_8h_a4f38e0c60d9b152e8f5b945161ecb5d9}} 
+\index{vue.h@{vue.h}!creer\_popupWin@{creer\_popupWin}}
+\index{creer\_popupWin@{creer\_popupWin}!vue.h@{vue.h}}
+\doxysubsubsection{\texorpdfstring{creer\_popupWin()}{creer\_popupWin()}}
+{\footnotesize\ttfamily Gtk\+Widget$\ast$ creer\+\_\+popup\+Win (\begin{DoxyParamCaption}\item[{char $\ast$}]{str }\end{DoxyParamCaption})}
+
+
+
+Cree une fenetre popup. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em str} & Le texte que l\textquotesingle{}on veut sur le popup \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Gtk\+Widget$\ast$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{vue_8h_ae5f4657312bd39af3898ea8c882a15a9}\label{vue_8h_ae5f4657312bd39af3898ea8c882a15a9}} 
+\index{vue.h@{vue.h}!VueConstructor@{VueConstructor}}
+\index{VueConstructor@{VueConstructor}!vue.h@{vue.h}}
+\doxysubsubsection{\texorpdfstring{VueConstructor()}{VueConstructor()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{struct_vue}{Vue}}$\ast$ Vue\+Constructor (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_modele}{Modele}} $\ast$}]{modele,  }\item[{Gtk\+Widget $\ast$}]{p\+Fenetre,  }\item[{Gtk\+Widget $\ast$}]{p\+Table,  }\item[{Gtk\+Widget $\ast$}]{infobar }\end{DoxyParamCaption})}
+
+
+
+Constructor for \mbox{\hyperlink{struct_vue}{Vue}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em modele} & Le modele \\
+\hline
+{\em p\+Fenetre} & La fenetre de jeu \\
+\hline
+{\em p\+Table} & la table dans laquelle tout sera storé \\
+\hline
+{\em infobar} & la barre de menu \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Vue$\ast$ 
+\end{DoxyReturn}

@@ -1,0 +1,12 @@
+digraph "modele.h"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  Node1 [label="modele.h",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip="Ce module contiens l'interface du modele pour l'implémentation du jeu puissance 4."];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node2 [label="controleur.h",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$controleur_8h.html",tooltip="CE module contiens l'interface du controleur pour l'implémentation du jeu puissance 4."];
+  Node1 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node3 [label="vue.h",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$vue_8h.html",tooltip="CE module contiens l'interface de la Vue pour l'implémentation du jeu puissance 4."];
+  Node3 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+}

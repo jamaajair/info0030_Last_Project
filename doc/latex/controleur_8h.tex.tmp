@@ -1,0 +1,147 @@
+\hypertarget{controleur_8h}{}\doxysection{controleur.\+h File Reference}
+\label{controleur_8h}\index{controleur.h@{controleur.h}}
+
+
+CE module contiens l\textquotesingle{}interface du controleur pour l\textquotesingle{}implémentation du jeu puissance 4.  
+
+
+{\ttfamily \#include \char`\"{}vue.\+h\char`\"{}}\newline
+{\ttfamily \#include $<$gtk/gtk.\+h$>$}\newline
+{\ttfamily \#include $<$gdk/gdkkeysyms.\+h$>$}\newline
+{\ttfamily \#include \char`\"{}modele.\+h\char`\"{}}\newline
+Include dependency graph for controleur.\+h\+:
+% FIG 0
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_controleur}{Controleur}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{controleur_8h_a8c663d5b3f670cca2e08d0829b7d0fd0}\label{controleur_8h_a8c663d5b3f670cca2e08d0829b7d0fd0}} 
+\#define {\bfseries NBCOLMAX}~20
+\end{DoxyCompactItemize}
+\doxysubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{controleur_8h_a2433421f3f61cbe8fd6f7c183fea9c36}\label{controleur_8h_a2433421f3f61cbe8fd6f7c183fea9c36}} 
+enum {\bfseries G\+\_\+\+STATE} \{ {\bfseries DONE}
+, {\bfseries PLAYING}
+ \}
+\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{struct_controleur}{Controleur}} $\ast$ \mbox{\hyperlink{controleur_8h_aec945afb94c1bffe7092ef820a132f51}{Constructor\+Controller}} (\mbox{\hyperlink{struct_vue}{Vue}} $\ast$vue, \mbox{\hyperlink{struct_modele}{Modele}} $\ast$modele)
+\begin{DoxyCompactList}\small\item\em Constructeur pour le controleur. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{controleur_8h_ae7406748d3a12048b5039ce5546ea165}\label{controleur_8h_ae7406748d3a12048b5039ce5546ea165}} 
+void $\ast$ {\bfseries putpiece} (Gtk\+Widget $\ast$p\+Bouton, gpointer data)
+\item 
+void $\ast$ \mbox{\hyperlink{controleur_8h_a33d2b2ebfbceae0f3be8278ace9db0b3}{incr\+\_\+select}} (Gtk\+Widget $\ast$p\+Bouton, gpointer data)
+\begin{DoxyCompactList}\small\item\em Prépare mentionne le fais que le joueur à décidé ou placer la pièce. \end{DoxyCompactList}\item 
+gboolean \mbox{\hyperlink{controleur_8h_ae8a5d1a9fef7161e84862203820ccbf1}{wincondition}} (Couleur $\ast$col, \mbox{\hyperlink{struct_controleur}{Controleur}} $\ast$ctrl)
+\begin{DoxyCompactList}\small\item\em Fonction booleenne pour savoir si le jeu est terminé non. \end{DoxyCompactList}\item 
+void $\ast$ \mbox{\hyperlink{controleur_8h_a1a4d53bb4700f5be0769593fc2a6fe8c}{autoplay}} (\mbox{\hyperlink{struct_controleur}{Controleur}} $\ast$ctrl)
+\begin{DoxyCompactList}\small\item\em Fais jouer l\textquotesingle{}ordinateur. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{controleur_8h_a49fb0bb7c93dd3f644965739a354fe7c}\label{controleur_8h_a49fb0bb7c93dd3f644965739a354fe7c}} 
+void $\ast$ {\bfseries reset} (Gtk\+Widget $\ast$p\+Bouton, gpointer data)
+\end{DoxyCompactItemize}
+\doxysubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{controleur_8h_a6e36422a4c0afef0a48de2eb24648257}\label{controleur_8h_a6e36422a4c0afef0a48de2eb24648257}} 
+G\+\_\+\+STATE {\bfseries STATE}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+CE module contiens l\textquotesingle{}interface du controleur pour l\textquotesingle{}implémentation du jeu puissance 4. 
+
+\begin{DoxyAuthor}{Author}
+MARZOUK OURO-\/\+GOMMA S204743 et Jamaa Jair 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Date}
+7 mai 2022 
+\end{DoxyDate}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{controleur_8h_a1a4d53bb4700f5be0769593fc2a6fe8c}\label{controleur_8h_a1a4d53bb4700f5be0769593fc2a6fe8c}} 
+\index{controleur.h@{controleur.h}!autoplay@{autoplay}}
+\index{autoplay@{autoplay}!controleur.h@{controleur.h}}
+\doxysubsubsection{\texorpdfstring{autoplay()}{autoplay()}}
+{\footnotesize\ttfamily void$\ast$ autoplay (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_controleur}{Controleur}} $\ast$}]{ctrl }\end{DoxyParamCaption})}
+
+
+
+Fais jouer l\textquotesingle{}ordinateur. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ctrl} & le controlleur \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void$\ast$ L\textquotesingle{}ordinateur à placé une piece dans le tableau 
+\end{DoxyReturn}
+\mbox{\Hypertarget{controleur_8h_aec945afb94c1bffe7092ef820a132f51}\label{controleur_8h_aec945afb94c1bffe7092ef820a132f51}} 
+\index{controleur.h@{controleur.h}!ConstructorController@{ConstructorController}}
+\index{ConstructorController@{ConstructorController}!controleur.h@{controleur.h}}
+\doxysubsubsection{\texorpdfstring{ConstructorController()}{ConstructorController()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{struct_controleur}{Controleur}}$\ast$ Constructor\+Controller (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_vue}{Vue}} $\ast$}]{vue,  }\item[{\mbox{\hyperlink{struct_modele}{Modele}} $\ast$}]{modele }\end{DoxyParamCaption})}
+
+
+
+Constructeur pour le controleur. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vue} & La vue \\
+\hline
+{\em modele} & Le modèle \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{controleur_8h_a33d2b2ebfbceae0f3be8278ace9db0b3}\label{controleur_8h_a33d2b2ebfbceae0f3be8278ace9db0b3}} 
+\index{controleur.h@{controleur.h}!incr\_select@{incr\_select}}
+\index{incr\_select@{incr\_select}!controleur.h@{controleur.h}}
+\doxysubsubsection{\texorpdfstring{incr\_select()}{incr\_select()}}
+{\footnotesize\ttfamily void$\ast$ incr\+\_\+select (\begin{DoxyParamCaption}\item[{Gtk\+Widget $\ast$}]{p\+Bouton,  }\item[{gpointer}]{data }\end{DoxyParamCaption})}
+
+
+
+Prépare mentionne le fais que le joueur à décidé ou placer la pièce. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em p\+Bouton} & Le bouton choisi \\
+\hline
+{\em data} & La structure à laquelle le bouton appartiens \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void$\ast$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{controleur_8h_ae8a5d1a9fef7161e84862203820ccbf1}\label{controleur_8h_ae8a5d1a9fef7161e84862203820ccbf1}} 
+\index{controleur.h@{controleur.h}!wincondition@{wincondition}}
+\index{wincondition@{wincondition}!controleur.h@{controleur.h}}
+\doxysubsubsection{\texorpdfstring{wincondition()}{wincondition()}}
+{\footnotesize\ttfamily gboolean wincondition (\begin{DoxyParamCaption}\item[{Couleur $\ast$}]{col,  }\item[{\mbox{\hyperlink{struct_controleur}{Controleur}} $\ast$}]{ctrl }\end{DoxyParamCaption})}
+
+
+
+Fonction booleenne pour savoir si le jeu est terminé non. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em couleur} & La couleur sur laquelle on veut voir la victoire \\
+\hline
+{\em ctrl} & Le controleur \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+gboolean retourne vrai si une condition de victoire est remplie, false sinon 
+\end{DoxyReturn}

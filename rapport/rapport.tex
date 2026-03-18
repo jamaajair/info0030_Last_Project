@@ -1,0 +1,44 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+
+\title{Connect-4-0030 Rapport}
+\author{marzouk Ouro-Gomma && Jamaa Jair}
+\date{May 2022}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+Dans ce rapport nous essayerons au mieux d'expliquer l'architecture générale du code et les interactions que les différentes parties de celui-ci ont entre elles, ensuite nous aborderons les structures de données utilisées.
+\section{Architecture générale du code}
+L'architecture du code à pour trait général l'utilisation du pattern MVC, Basée sur la présence de 3 headers(modele.h, vue.h et controleur.h) et les fichier qui les implémentent(modele.c, vue.c et contrôleur.c).\\\\
+
+Le modèle contient toutes les données relatives au jeu la vue est la partie graphique du jeu et le contrôleur est le coeur du programme qui contient les notamment implémentions issue des inputs de l'utilisateur.
+
+\section{Structures de donnée}
+Conformément au pattern MVC, les structures de données principales du jeu sont les structures Modele, Vue et Controleur.\\\\
+La structure Modèle conformément contient les données nécessaires au jeu. La structure vue contien l'aspect graphique du jeu et la structure Controleur contient le modèle et la vue
+\newpage
+\section{Algorithmes particuliers}
+Ce jeu à dans l'ensemble une implémentation simple, cependant, deux algorithmes sortent du lot.\\
+L'algorithme de détection de combos et l'algorithme utilisé par le bot pour ses choix de placement.
+\subsection{Combos}
+La méthode que nous avons choisie d'utiliser pour vérifier qu'un alignement de 4 pièces de la même  couleur se trouve dans le plateau de jeu consiste à itérer parmi les lignes, puis les colonnes puis les diagonales(descendantes et montantes). et de renvoyer la valeur "true" en cas du succès et la valeur "false" dans le cas contraire.\\
+Cette vérification itérative ce fait après chaque placement de pièce que cela soit du joueur ou de l'ordinateur.
+\subsection{Autoplay}
+la manière choisie pour l'implémentation de "l'intelligence artificielle" est très similaire à celle utilisée pour détecter les combos (Cela s'explique puisque l'objectif principal de l'ordinateur est de réaliser un combo et d'empêcher ceux de l'utilisateur).
+
+La seule différence est la vérification de la présence, ou non d'une pièce à l'endroit ou un combo pourrait être arrêté(joueur)  ou réalisé(ordinateur).
+\section{Analyse de performances}
+\section{Interface graphique}
+\section{Gestion du code et SCM}
+L'utilisation du source code manager à été un atout majeur à notre coopération tout au long de ce projet.
+Cela à grandement facilité les moment ou nous travaillions simultanément sur le projet et durant les moments ou nous travaillions en différé la simplicité et vitesse de partage du code depuis le dépôt à été des plus appréciée.
+\section{Coopération au sein du groupe}
+La coopération au sein du groupe s'est passée en règle générale très bien, on à mis en place les bases du projet ensemble et ensuite réparti les tâche d'une manière équitable, cela s'est passé sans accrocs et dans la convivialité.
+\section{Améliorations possibles}
+L'algorithme de l'autoplay et l'algorithme de détection des combos qui sont les deux algorithmes centraux pourraient être mis en place de manière bien plus intelligente que celle décrite plus haut dans le rapport.
+\section{Ce que ce projet nous a appris}
+L'utilisation du pattern MVC nous a ouvert la vue sur une nouvelle manière de concevoir une application, il ne suffit pas de se mettre devant son ordinateur et de taper du code pendant des heures pour que ça fonctionne. Il existe des conventions qui rendent le travail non seulement plus structuré mais aussi plus efficaces et c'est cela pour moi quelque chose qui s'est avéré plus utile que prévu. 
+\end{document}

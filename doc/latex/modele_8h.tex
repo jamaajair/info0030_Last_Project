@@ -1,0 +1,152 @@
+\hypertarget{modele_8h}{}\doxysection{modele.\+h File Reference}
+\label{modele_8h}\index{modele.h@{modele.h}}
+
+
+Ce module contiens l\textquotesingle{}interface du modele pour l\textquotesingle{}implémentation du jeu puissance 4.  
+
+
+This graph shows which files directly or indirectly include this file\+:
+% FIG 0
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_joueur}{Joueur}}
+\item 
+struct \mbox{\hyperlink{struct_node}{Node}}
+\item 
+struct \mbox{\hyperlink{struct_list_score}{List\+Score}}
+\item 
+struct \mbox{\hyperlink{struct_modele}{Modele}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{struct_modele}{Modele}} $\ast$ \mbox{\hyperlink{modele_8h_a9f2a8607987df191795b016e69f08602}{Modele\+Constructor}} (int nb\+Lignes, int nb\+Colonnes, char $\ast$nom\+\_\+joeur, char $\ast$fscore)
+\begin{DoxyCompactList}\small\item\em Constructeur pour le modele. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{struct_joueur}{Joueur}} $\ast$ \mbox{\hyperlink{modele_8h_a21dfa3b932dab160bbfdf723ef7f19e3}{creer\+\_\+joueur}} (int score, char $\ast$nom)
+\begin{DoxyCompactList}\small\item\em Cree un joueur et alloe de la mémoire. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{modele_8h_a415d391f05430358b109cd321768ac82}{verifier\+\_\+existance\+\_\+joueur}} (char $\ast$nom, \mbox{\hyperlink{struct_list_score}{List\+Score}} $\ast$ls)
+\begin{DoxyCompactList}\small\item\em Verifie si le joueur est déjà dans la liste. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{modele_8h_a238659ba7021cbb00478248d421e7b57}\label{modele_8h_a238659ba7021cbb00478248d421e7b57}} 
+\mbox{\hyperlink{struct_list_score}{List\+Score}} $\ast$ {\bfseries ajouter} (\mbox{\hyperlink{struct_list_score}{List\+Score}} $\ast$ls, \mbox{\hyperlink{struct_joueur}{Joueur}} $\ast$\mbox{\hyperlink{struct_joueur}{Joueur}})
+\item 
+void \mbox{\hyperlink{modele_8h_ac2f11438b23f648c388fd0e2c1926253}{mis\+\_\+a\+\_\+jour\+\_\+score}} (\mbox{\hyperlink{struct_modele}{Modele}} $\ast$modele, char $\ast$nom\+\_\+joeur)
+\begin{DoxyCompactList}\small\item\em Met à jour la liste de score. \end{DoxyCompactList}\item 
+void $\ast$ \mbox{\hyperlink{modele_8h_ae919422706427bf8b37228299d18fec5}{afficher\+\_\+playerlist}} (\mbox{\hyperlink{struct_modele}{Modele}} $\ast$md)
+\begin{DoxyCompactList}\small\item\em affiche la liste de joueur dans le terminal \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Ce module contiens l\textquotesingle{}interface du modele pour l\textquotesingle{}implémentation du jeu puissance 4. 
+
+\begin{DoxyAuthor}{Author}
+MARZOUK OURO-\/\+GOMMA S204743 et Jamaa Jair 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Date}
+7 mai 2022 
+\end{DoxyDate}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{modele_8h_ae919422706427bf8b37228299d18fec5}\label{modele_8h_ae919422706427bf8b37228299d18fec5}} 
+\index{modele.h@{modele.h}!afficher\_playerlist@{afficher\_playerlist}}
+\index{afficher\_playerlist@{afficher\_playerlist}!modele.h@{modele.h}}
+\doxysubsubsection{\texorpdfstring{afficher\_playerlist()}{afficher\_playerlist()}}
+{\footnotesize\ttfamily void$\ast$ afficher\+\_\+playerlist (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_modele}{Modele}} $\ast$}]{md }\end{DoxyParamCaption})}
+
+
+
+affiche la liste de joueur dans le terminal 
+
+
+\begin{DoxyParams}{Parameters}
+{\em md} & le modele \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void$\ast$ la liste à été affichée 
+\end{DoxyReturn}
+\mbox{\Hypertarget{modele_8h_a21dfa3b932dab160bbfdf723ef7f19e3}\label{modele_8h_a21dfa3b932dab160bbfdf723ef7f19e3}} 
+\index{modele.h@{modele.h}!creer\_joueur@{creer\_joueur}}
+\index{creer\_joueur@{creer\_joueur}!modele.h@{modele.h}}
+\doxysubsubsection{\texorpdfstring{creer\_joueur()}{creer\_joueur()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{struct_joueur}{Joueur}}$\ast$ creer\+\_\+joueur (\begin{DoxyParamCaption}\item[{int}]{score,  }\item[{char $\ast$}]{nom }\end{DoxyParamCaption})}
+
+
+
+Cree un joueur et alloe de la mémoire. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em score} & Le score du joueur \\
+\hline
+{\em nom} & le nom du joueur \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Joueur$\ast$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{modele_8h_ac2f11438b23f648c388fd0e2c1926253}\label{modele_8h_ac2f11438b23f648c388fd0e2c1926253}} 
+\index{modele.h@{modele.h}!mis\_a\_jour\_score@{mis\_a\_jour\_score}}
+\index{mis\_a\_jour\_score@{mis\_a\_jour\_score}!modele.h@{modele.h}}
+\doxysubsubsection{\texorpdfstring{mis\_a\_jour\_score()}{mis\_a\_jour\_score()}}
+{\footnotesize\ttfamily void mis\+\_\+a\+\_\+jour\+\_\+score (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_modele}{Modele}} $\ast$}]{modele,  }\item[{char $\ast$}]{nom\+\_\+joeur }\end{DoxyParamCaption})}
+
+
+
+Met à jour la liste de score. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em modele} & le modele dans lequel se trouve la liste \\
+\hline
+{\em nom\+\_\+joeur} & le nom du joueur actuel \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{modele_8h_a9f2a8607987df191795b016e69f08602}\label{modele_8h_a9f2a8607987df191795b016e69f08602}} 
+\index{modele.h@{modele.h}!ModeleConstructor@{ModeleConstructor}}
+\index{ModeleConstructor@{ModeleConstructor}!modele.h@{modele.h}}
+\doxysubsubsection{\texorpdfstring{ModeleConstructor()}{ModeleConstructor()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{struct_modele}{Modele}}$\ast$ Modele\+Constructor (\begin{DoxyParamCaption}\item[{int}]{nb\+Lignes,  }\item[{int}]{nb\+Colonnes,  }\item[{char $\ast$}]{nom\+\_\+joeur,  }\item[{char $\ast$}]{fscore }\end{DoxyParamCaption})}
+
+
+
+Constructeur pour le modele. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nb\+Lignes} & Nombre de lignes du jeu \\
+\hline
+{\em nb\+Colonnes} & Nombre de colonnes \\
+\hline
+{\em nom\+\_\+joeur} & Nom du joueur au lancement \\
+\hline
+{\em fscore} & le fichier ou storer les scores \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Modele$\ast$ le modele à été construit 
+\end{DoxyReturn}
+\mbox{\Hypertarget{modele_8h_a415d391f05430358b109cd321768ac82}\label{modele_8h_a415d391f05430358b109cd321768ac82}} 
+\index{modele.h@{modele.h}!verifier\_existance\_joueur@{verifier\_existance\_joueur}}
+\index{verifier\_existance\_joueur@{verifier\_existance\_joueur}!modele.h@{modele.h}}
+\doxysubsubsection{\texorpdfstring{verifier\_existance\_joueur()}{verifier\_existance\_joueur()}}
+{\footnotesize\ttfamily int verifier\+\_\+existance\+\_\+joueur (\begin{DoxyParamCaption}\item[{char $\ast$}]{nom,  }\item[{\mbox{\hyperlink{struct_list_score}{List\+Score}} $\ast$}]{ls }\end{DoxyParamCaption})}
+
+
+
+Verifie si le joueur est déjà dans la liste. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nom} & Le nom du joueur \\
+\hline
+{\em ls} & la liste \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int -\/1 si le joueur n\textquotesingle{}est pas présent et 1 sinon 
+\end{DoxyReturn}
